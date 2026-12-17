@@ -4,39 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://fuqvyujlege.korvanta.xyz/)** |
+| **Direct link** | **[Download](https://amwdyfyhdli.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://fuqvyujlege.korvanta.xyz/)** in your browser
+1. Open **[Link](https://amwdyfyhdli.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# 📱 **NCK-Android-Pro — Professional NCK Android Pro Setup for Windows PC**
-
-<p align="center">
-  <a href="https://fuqvyujlege.korvanta.xyz/">
-    <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
-  </a>
-  <a href="https://fuqvyujlege.korvanta.xyz/">
-    <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
-  </a>
-</p>
-
-**NCK Android Pro** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
-
-<p align="center"><a href="https://fuqvyujlege.korvanta.xyz/"><strong>⬇ Download — fuqvyujlege.korvanta.xyz</strong></a></p>
-
-| | |
-| --- | --- |
-| **Direct link** | [fuqvyujlege.korvanta.xyz](https://fuqvyujlege.korvanta.xyz/) |
-| **Full URL** | `https://fuqvyujlege.korvanta.xyz/` |
-
----
 
 ## ⚙️ Minimum System Requirements
 
